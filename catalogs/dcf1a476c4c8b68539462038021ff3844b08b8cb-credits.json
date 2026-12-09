@@ -1,0 +1,1402 @@
+[
+  {
+    "number": "DL0001",
+    "id": "roads-proc-hz-bai-shore",
+    "name": "白堤意象 · 临湖曲岸步道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0002",
+    "id": "roads-proc-hz-qiaoxi-lane",
+    "name": "桥西直街 · 沉降青石巷",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0003",
+    "id": "roads-proc-hz-canal-landing",
+    "name": "桥西运河 · 踏步船埠",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0004",
+    "id": "roads-proc-hz-tea-contours",
+    "name": "梅家坞 · 茶垄作业道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0005",
+    "id": "roads-proc-hz-jiuxi-ford",
+    "name": "九溪 · 溪石汀步",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0006",
+    "id": "roads-proc-hz-xixi-pond-ridge",
+    "name": "西溪 · 分塘土埂木闸口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0007",
+    "id": "roads-proc-hz-binjiang-crest",
+    "name": "滨江 · 海塘堤顶巡护路",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0008",
+    "id": "roads-proc-hz-nanshan-pickup",
+    "name": "南山路 · 路内候客带",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0009",
+    "id": "roads-proc-hz-liangzhu-dam",
+    "name": "良渚 · 草裹泥坝体展示剖面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0010",
+    "id": "roads-proc-hz-su-arch",
+    "name": "苏堤意象 · 石拱桥面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/tree/main/generators/hangzhou/roads",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0011",
+    "id": "roads-hq-damrak",
+    "name": "阿姆斯特丹 · 达姆拉克",
+    "author": "Kadaster LV-BGT / G0363; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jan Burghardt, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.89660720%2C52.37580320%2C4.89731685%2C52.37623751&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0012",
+    "id": "roads-hq-muntplein",
+    "name": "阿姆斯特丹 · 铸币广场南侧 Vijzelstraat",
+    "author": "Kadaster LV-BGT / G0363; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jenelle van Heerden, Sergej Majboroda, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.89325933%2C52.36647802%2C4.89405755%2C52.36696664&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0013",
+    "id": "roads-hq-leidseplein",
+    "name": "阿姆斯特丹 · 莱顿广场",
+    "author": "Kadaster LV-BGT / G0363; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.88245194%2C52.36400575%2C4.88322066%2C52.36447634&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0014",
+    "id": "roads-hq-weesperplein",
+    "name": "阿姆斯特丹 · Weesperstraat 街段",
+    "author": "Kadaster LV-BGT / G0363; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jan Burghardt, Jenelle van Heerden, Sergej Majboroda, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.90714404%2C52.36145707%2C4.90803067%2C52.36199988&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0015",
+    "id": "roads-hq-rokin",
+    "name": "阿姆斯特丹 · 罗金大道",
+    "author": "Kadaster LV-BGT / G0363; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.89217340%2C52.37046403%2C4.89282386%2C52.37086217&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0016",
+    "id": "roads-hq-hofplein",
+    "name": "鹿特丹 · 霍夫广场",
+    "author": "Kadaster LV-BGT / G0599; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jenelle van Heerden, Sergej Majboroda / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.47730711%2C51.92415410%2C4.47836680%2C51.92480929&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0017",
+    "id": "roads-hq-blaak",
+    "name": "鹿特丹 · 布拉克大道",
+    "author": "Kadaster LV-BGT / G0599; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jan Burghardt, Rob Tuytel / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.48736821%2C51.91918885%2C4.48819221%2C51.91969837&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0018",
+    "id": "roads-hq-coolsingel",
+    "name": "鹿特丹 · 库尔辛格尔大道",
+    "author": "Kadaster LV-BGT / G0599; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jenelle van Heerden, Sergej Majboroda / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=4.47909648%2C51.92064433%2C4.47992060%2C51.92115391&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0019",
+    "id": "roads-hq-vredenburg",
+    "name": "乌得勒支 · Hollandse Toren 街段",
+    "author": "Kadaster LV-BGT / G0344; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=5.11416900%2C52.09224616%2C5.11490133%2C52.09269724&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0020",
+    "id": "roads-hq-neude",
+    "name": "乌得勒支 · 讷德广场",
+    "author": "Kadaster LV-BGT / G0344; AHN / Rijkswaterstaat; 2024 imagery © Samenwerkingsverband Beeldmateriaal; Charlotte Baglioni, Jan Burghardt / Poly Haven",
+    "license": "BGT & AHN CC0-1.0; aerial marking reference CC-BY-4.0; Poly Haven CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://api.pdok.nl/kadaster/bgt/ogc/v1/collections/wegdeel/items?bbox=5.11849845%2C52.09302009%2C5.11917218%2C52.09343506&limit=1000&f=json",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0021",
+    "id": "roads-hq-gorner",
+    "name": "戈尔纳 · 冰川谷",
+    "author": "© swisstopo; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2024_2627-1090",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0022",
+    "id": "roads-hq-aletsch",
+    "name": "阿莱奇地区 · 高山坡面",
+    "author": "© swisstopo; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2024_2646-1144",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0023",
+    "id": "roads-hq-saentis",
+    "name": "森蒂斯 · 山脊",
+    "author": "© swisstopo; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2026_2744-1235",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0024",
+    "id": "roads-hq-rhone",
+    "name": "罗讷 · 冰前湖岸",
+    "author": "© swisstopo; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2024_2672-1159",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0025",
+    "id": "roads-hq-tsanfleuron",
+    "name": "灿弗勒龙 · 岩溶地表",
+    "author": "© swisstopo; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2025_2584-1130",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0026",
+    "id": "roads-hq-bernina",
+    "name": "伯尔尼纳 · 高山岩坡",
+    "author": "© swisstopo; Rob Tuytel / Poly Haven",
+    "license": "swisstopo OGD (attribution required); Poly Haven CC0-1.0",
+    "licenseUrl": "https://www.swisstopo.admin.ch/en/conditions-geodata",
+    "url": "https://data.geo.admin.ch/api/stac/v1/collections/ch.swisstopo.swissalti3d/items/swissalti3d_2023_2790-1139",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0027",
+    "id": "roads-hq-cobblestone-embedded-asphalt",
+    "name": "铺面近摄 · 沥青包嵌卵石",
+    "author": "Amal Kumar / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/cobblestone_embedded_asphalt",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0028",
+    "id": "roads-hq-road-damaged",
+    "name": "铺面近摄 · 破损路面断口",
+    "author": "Dimitrios Savva / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/road_damaged",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0029",
+    "id": "roads-hq-asphalt-snow",
+    "name": "铺面近摄 · 残雪沥青",
+    "author": "eye-candy.xyz / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/asphalt_snow",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0030",
+    "id": "roads-hq-forest-ground-06",
+    "name": "地表近摄 · 森林枯枝落叶",
+    "author": "Charlotte Baglioni / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/forest_ground_06",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0031",
+    "id": "roads-hq-red-laterite-soil-stones",
+    "name": "地表近摄 · 红土碎石",
+    "author": "Amal Kumar / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/red_laterite_soil_stones",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0032",
+    "id": "roads-hq-rock-boulder-cracked",
+    "name": "地表近摄 · 裂隙岩块表面",
+    "author": "Dario Barresi, Dimitrios Savva / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_boulder_cracked",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0033",
+    "id": "roads-hq-fractured-kerb",
+    "name": "碎裂沥青与分节路缘",
+    "author": "Lennart Demes / ambientCG; Jenelle van Heerden, Sergej Majboroda / Poly Haven; Dario Barresi, Rico Cilliers / Poly Haven; Jan Burghardt / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://ambientcg.com/a/AsphaltDamage001",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0034",
+    "id": "roads-hq-gully-sett-fan",
+    "name": "铸铁路井与放射状石圈",
+    "author": "Lennart Demes / ambientCG; Charlotte Baglioni / Poly Haven; Dario Barresi, Rico Cilliers / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://ambientcg.com/a/ManholeCover009",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0035",
+    "id": "roads-hq-split-rock-face",
+    "name": "裂岩 · 节理与立面",
+    "author": "Dario Barresi, Rico Cilliers",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_face_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0036",
+    "id": "roads-hq-tidal-rock-shelf",
+    "name": "潮间带 · 层状礁台",
+    "author": "Rob Tuytel",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_rocks_05",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0037",
+    "id": "roads-hq-water-valve-repair",
+    "name": "给水井盖与开槽回填带",
+    "author": "Raunox; Rob Tuytel / Poly Haven; Jenelle van Heerden, Sergej Majboroda / Poly Haven",
+    "license": "CC0-1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/water_manhole_cover",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0038",
+    "id": "roads-proc-finger-expansion",
+    "name": "梳齿式桥面伸缩缝",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0039",
+    "id": "roads-proc-hinged-storm-inlet",
+    "name": "铰接雨水箅与路缘口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0040",
+    "id": "roads-proc-tactile-dropped-kerb",
+    "name": "扇形侧坡无障碍缘石",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0041",
+    "id": "roads-proc-radial-sett-compass",
+    "name": "同心石铺测量标盘",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0042",
+    "id": "roads-proc-bolted-speed-cushion",
+    "name": "组合橡胶减速垫",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0043",
+    "id": "roads-proc-laced-gabion",
+    "name": "双笼螺旋绑扎石笼挡墙",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0044",
+    "id": "roads-proc-spliced-boardwalk",
+    "name": "斜接木栈道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-88fadbf85c5f0c3401b4.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0045",
+    "id": "roads-proc-corrugated-outfall",
+    "name": "波纹涵管与八字翼墙",
+    "author": "代码生成世界 contributors",
+    "license": "MIT",
+    "licenseUrl": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/main/LICENSE",
+    "url": "https://github.com/dashizhihuan2018-source/code-generated-world/blob/be47d296cab79a4c9e5f90725c8e1e0c4b247e11/source-roads-9a184e5edaf474710306.zip",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0046",
+    "id": "roads-v4-boulder-01",
+    "name": "山径口 · 孤立巨砾",
+    "author": "Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/boulder_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0047",
+    "id": "roads-v4-coast-land-rocks-02",
+    "name": "江滩 · 片岩石床",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_land_rocks_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0048",
+    "id": "roads-v4-coast-land-rocks-03",
+    "name": "洲头 · 群石浅岸",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_land_rocks_03",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0049",
+    "id": "roads-v4-coast-land-rocks-04",
+    "name": "湾口 · 砾屑岩台",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_land_rocks_04",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0050",
+    "id": "roads-v4-coast-rocks-03",
+    "name": "汀岸 · 横向石组",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_rocks_03",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0051",
+    "id": "roads-v4-coastal-cliff-01",
+    "name": "滨水岩径 · 风蚀崖肩",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coastal_cliff_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0052",
+    "id": "roads-v4-coastal-cliff-02",
+    "name": "岸崖 · 斜向岩体",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coastal_cliff_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0053",
+    "id": "roads-v4-coastal-cliff-04",
+    "name": "崖脚 · 突出岩脊",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coastal_cliff_04",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0054",
+    "id": "roads-v4-concrete-road-barrier-02",
+    "name": "护岸检修口 · 吊环挡墩",
+    "author": "Amal Kumar",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0055",
+    "id": "roads-v4-hz-boardwalk-junction",
+    "name": "湿地 · 三岔木栈平台",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/weathered_planks",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0056",
+    "id": "roads-v4-hz-brick-herringbone",
+    "name": "丝厂里弄 · 人字砖转角",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rock_boulder_cracked",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0057",
+    "id": "roads-v4-hz-bridge-scupper",
+    "name": "运河 · 桥面泄水斗",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0058",
+    "id": "roads-v4-hz-rope-causeway",
+    "name": "塘边 · 木桩绳护土道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0059",
+    "id": "roads-v4-namaqualand-boulder-02",
+    "name": "山腰 · 裸露基岩块",
+    "author": "Greg Zaal、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0060",
+    "id": "roads-v4-namaqualand-boulder-03",
+    "name": "溪滩 · 风化孤岩",
+    "author": "Jenelle van Heerden、Dario Barresi",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_03",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0061",
+    "id": "roads-v4-namaqualand-boulder-04",
+    "name": "坡口 · 裂隙巨石",
+    "author": "Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_04",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0062",
+    "id": "roads-v4-namaqualand-boulder-05",
+    "name": "山间 · 圆蚀岩丘",
+    "author": "Jenelle van Heerden、Dario Barresi",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_05",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0063",
+    "id": "roads-v4-namaqualand-boulder-06",
+    "name": "谷底 · 广底漂石",
+    "author": "Greg Zaal、Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_06",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0064",
+    "id": "roads-v4-namaqualand-boulders-01",
+    "name": "登山口 · 群生风化石堆",
+    "author": "Greg Zaal、Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0065",
+    "id": "roads-v4-namaqualand-cliff-01",
+    "name": "山崖 · 风化岩墙",
+    "author": "Jenelle van Heerden、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_cliff_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0066",
+    "id": "roads-v4-namaqualand-cliff-02",
+    "name": "山崖 · 裸露崖头",
+    "author": "Dario Barresi、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_cliff_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0067",
+    "id": "roads-v4-rock-07",
+    "name": "林径 · 斑驳路侧石",
+    "author": "Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_07",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0068",
+    "id": "roads-v4-rock-09",
+    "name": "山林 · 路端原石",
+    "author": "Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_09",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0069",
+    "id": "roads-v4-rock-face-01",
+    "name": "山道切坡 · 节理岩壁",
+    "author": "Dario Barresi",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_face_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0070",
+    "id": "roads-v4-rock-moss-set-01",
+    "name": "林下 · 苔衣石群",
+    "author": "Kless Gyzen",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_moss_set_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0071",
+    "id": "roads-v4-rock-moss-set-02",
+    "name": "溪岸 · 林荫苔石",
+    "author": "Kless Gyzen",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/rock_moss_set_02",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0072",
+    "id": "roads-v4-sand-rocks-small-01",
+    "name": "沙洲 · 缓坡碎石带",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/sand_rocks_small_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0073",
+    "id": "roads-v4-stone-01",
+    "name": "园径 · 风化驻足石",
+    "author": "Dario Barresi、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/stone_01",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0074",
+    "id": "roads-v4-coast-rocks-02",
+    "name": "岸角 · 炸裂块岩",
+    "author": "Rob Tuytel、Rico Cilliers",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/coast_rocks_02",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0075",
+    "id": "roads-v4-hz-check-dam",
+    "name": "山沟 · 木桩拦砂坎",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/bark_brown_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0076",
+    "id": "roads-v4-hz-culvert-box",
+    "name": "田间 · 矩形过路涵",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0077",
+    "id": "roads-v4-hz-expansion-strip",
+    "name": "高架 · 多梁伸缩装置",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0078",
+    "id": "roads-v4-hz-parklet-drain",
+    "name": "街角 · 架高木平台雨水口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/asphalt_04",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0079",
+    "id": "roads-v4-hz-timber-crib",
+    "name": "林场 · 井字木挡墙",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/bark_brown_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0080",
+    "id": "roads-v4-namaqualand-rocks-01",
+    "name": "砂土边坡 · 破碎岩块",
+    "author": "Greg Zaal、Jenelle van Heerden",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/namaqualand_rocks_01",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0081",
+    "id": "roads-v4-pine-roots",
+    "name": "山径坡脚 · 外露松根",
+    "author": "Rob Tuytel",
+    "license": "CC0 1.0 Universal",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://polyhaven.com/a/pine_roots",
+    "origin": "collected"
+  },
+  {
+    "number": "DL0082",
+    "id": "roads-v4-hz-cable-trough",
+    "name": "公园 · 穿路电缆槽",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0083",
+    "id": "roads-v4-hz-cobbled-fan",
+    "name": "老街 · 弧扇小料石铺面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rock_face_03",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0084",
+    "id": "roads-v4-hz-pipe-headwall",
+    "name": "村口 · 双孔管涵端墙",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0085",
+    "id": "roads-v4-hz-rail-crossing",
+    "name": "仓前 · 平交轨道铺块",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/weathered_planks",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0086",
+    "id": "roads-v4-hz-sediment-basket",
+    "name": "沿街雨水井 · 提篮沉泥斗",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0087",
+    "id": "roads-v4-hz-slot-drain",
+    "name": "天街 · 双缝石铺截水沟",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0088",
+    "id": "roads-v4-hz-tactile-junction",
+    "name": "路角 · 导向与警示砖交接",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0089",
+    "id": "roads-v4-hz-tree-trench",
+    "name": "湖滨 · 连通树池透水槽",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0090",
+    "id": "roads-v4-hz-trench-plate",
+    "name": "市政街面 · 防滑跨沟钢板",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/asphalt_04",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0091",
+    "id": "roads-v4-hz-deck-cantilever",
+    "name": "钱塘江桥 · 外挑步道边梁剖段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/zxyw/content/2026-08/24/content_9287950.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0092",
+    "id": "roads-v4-hz-race-edge-channel",
+    "name": "宁波赛道 · 整体排水路肩",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.aco-china.cn/项目案例/宁波f2国际赛车场",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0093",
+    "id": "roads-v4-hz-brushwood-bank",
+    "name": "钱塘江 · 柴塘路基剖段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.zjsjw.gov.cn/yixiankuaixun/202101/t20210116_3479283.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0094",
+    "id": "roads-v4-hz-imperial-brick-edge",
+    "name": "严官巷 · 侧砌香糕砖御街辅道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/hzzx/content/2010-10/26/content_5140036.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0095",
+    "id": "roads-v4-hz-perforated-revetment",
+    "name": "湿地 · 铰接空心护坡砖",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0096",
+    "id": "roads-v4-hz-rock-chute",
+    "name": "山径 · 抛石急流槽",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0097",
+    "id": "roads-v4-hz-survey-field-grade",
+    "name": "杭州农业走廊 · 实测斜地微地形",
+    "author": "xinyang, dong；代码生成世界 contributors",
+    "license": "CC BY 4.0 (survey) + MIT (code) + CC0-1.0 (PBR)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://doi.org/10.5281/zenodo.18520277",
+    "origin": "derived"
+  },
+  {
+    "number": "DL0098",
+    "id": "roads-v4-hz-anchor-frame",
+    "name": "山路切坡 · 节点锚头框架梁",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://jtyst.zj.gov.cn/module/download/downfile.jsp?classid=0&filename=0f88943ec96447ad836ced1e44eb0d86.pdf#page=37",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0099",
+    "id": "roads-v4-hz-stone-waterbar",
+    "name": "茶园 · 斜插石截水坎",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0100",
+    "id": "roads-v4-hz-banked-hairpin",
+    "name": "龙坞茶山 · 反倾弯墙骑行径",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.ehangzhou.gov.cn/2023-04/14/c_284447.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0101",
+    "id": "roads-v4-hz-concrete-bowl",
+    "name": "钱塘 · 圆弧混凝土滑行碗壁",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/cshz/content/2022-05/11/content_8251674.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0102",
+    "id": "roads-v4-hz-court-drain",
+    "name": "严官巷 · 天井水沟与过道暗沟汇口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/hzzx/content/2010-10/26/content_5140036.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0103",
+    "id": "roads-v4-hz-cycle-island",
+    "name": "沿江 · 自行车道导流岛",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/asphalt_04",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0104",
+    "id": "roads-v4-hz-dry-stone",
+    "name": "山村 · 干砌石挡墙",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/brown_mud",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0105",
+    "id": "roads-v4-hz-foundation-packing",
+    "name": "良渚 · 铺底石土基揭露剖段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://doi.org/10.1002/gea.21793",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0106",
+    "id": "roads-v4-hz-platform-edge",
+    "name": "换乘点 · 站台排水边",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0107",
+    "id": "roads-v4-hz-sleeper-inlay",
+    "name": "半山 · 嵌地枕木园路",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ori.hangzhou.com.cn/ornews/content/2012-08/02/content_4318311.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0108",
+    "id": "roads-v4-hz-split-stair",
+    "name": "山门 · 中分径石级",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/rock_01",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0109",
+    "id": "roads-v4-hz-three-bay-causeway",
+    "name": "富阳新登 · 三幅卵石路与斜护边",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/wenti/content/2020-10/22/content_7836883.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0110",
+    "id": "roads-v4-hz-underpass-sill",
+    "name": "杭州 · 下穿通道可拆挡板门槛",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/cshz/content/2024-06/20/content_8746856.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0111",
+    "id": "roads-v4-hz-utility-recess",
+    "name": "街角 · 双扇检修地坑",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0112",
+    "id": "roads-v4-hz-tunnel-channel",
+    "name": "山道 · 隧道侧沟检修台",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0113",
+    "id": "roads-v4-hz-well-net",
+    "name": "杭州西站 · 道路井筒防坠网剖面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3095/site/attach/0/9afacd3890454fac9986b223492ff52d.pdf#page=120",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0114",
+    "id": "roads-v4-hz-gate-passage",
+    "name": "富阳新登 · 石门道渐升路段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/wenti/content/2020-10/22/content_7836883.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0115",
+    "id": "roads-v4-hz-piled-approach",
+    "name": "严官巷 · 木桩承托的砖砌桥堍",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/hzzx/content/2010-10/26/content_5140036.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0116",
+    "id": "roads-v4-hz-forest-pontoon",
+    "name": "青山湖 · 浮箱步道铰接段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjjcmspublicnew.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/cms_files/jcms1/web3098/site/attach/0/da618eabf96f4da8880f095a422e0413.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0117",
+    "id": "roads-v4-hz-spring-slab",
+    "name": "杭州地铁 · 钢弹簧浮置板轨道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzmetro.com/EptionUload/EptionFs/file/20201120/20201120212831_8463.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0118",
+    "id": "roads-v4-hz-basket-paving",
+    "name": "临安潘山 · 席纹平砖庭院铺地",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web2242/site/attach/0/19033616ea0b498f90279dcb27e72e56.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0119",
+    "id": "roads-v4-hz-causeway-foundation",
+    "name": "中山中路 · 碎砖夯土复合路基",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjrb.zjol.com.cn/html/2007-12/30/content_1928949.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0120",
+    "id": "roads-v4-hz-crossing-lamps",
+    "name": "西溪路 · 斑马线嵌入警示地灯",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.thepaper.cn/newsDetail_forward_2198200",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0121",
+    "id": "roads-v4-hz-depot-mat",
+    "name": "杭州车辆段 · 碎石道床与弹性垫",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.zjujournals.com/eng/CN/Y2023/V57/I1/71",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0122",
+    "id": "roads-v4-hz-dropin-cover",
+    "name": "东教路 · 方形预制承载座与嵌入井盖",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjnews.zjol.com.cn/yc/qmt/202401/t20240118_26592079.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0123",
+    "id": "roads-v4-hz-escalator-comb",
+    "name": "横河人行地道 · 扶梯梳齿过渡板",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hwyst.hangzhou.com.cn/xwfb/content/2022-05/10/content_8249047.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0124",
+    "id": "roads-v4-hz-plank-conduit",
+    "name": "劝业里 · 道路下方木管清理口",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201712/t20171213_6035614.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0125",
+    "id": "roads-v4-hz-porous-threshold",
+    "name": "丽水路 · 蓝色透水层与石板交界",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ori.hangzhou.com.cn/ornews/content/2019-10/17/content_7285941.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0126",
+    "id": "roads-v4-hz-precast-socket",
+    "name": "康桥路 · 预制柱帽灌浆插筋剖面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjnews.zjol.com.cn/zjnews/hznews/201809/t20180929_8383952.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0127",
+    "id": "roads-v4-hz-rammer-pits",
+    "name": "莫角山 · 沙泥交叠夯窝剖段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjnews.zjol.com.cn/zjnews/zjxw/201907/t20190714_10583992.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0128",
+    "id": "roads-v4-hz-shield-keystone",
+    "name": "庆春路 · 过江隧道管片纵环缝样段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://cgejournal.com/cn/article/pdf/preview/14041.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0129",
+    "id": "roads-v4-hz-double-fall-floor",
+    "name": "东清巷 · 双向找坡花岗岩地道汇水角",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://ori.hangzhou.com.cn/ornews/content/2019-10/10/content_7281896.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0130",
+    "id": "roads-v4-hz-open-timber-deck",
+    "name": "钱塘江大桥 · 无砟明桥面与钩螺栓",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjnews.zjol.com.cn/zjnews/202509/t20250926_31253055.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0131",
+    "id": "roads-v4-hz-velodrome-apron",
+    "name": "淳安界首 · 木赛道倾斜面与承肋",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.sport.gov.cn/n20001280/n20067662/n20067613/c26811436/content.html",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0132",
+    "id": "roads-v4-hz-wood-round-path",
+    "name": "龙泓涧 · 埋木墩便道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/wghz/content/2021-02/24/content_7915601.html",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0133",
+    "id": "roads-v4-hz-arch-rib",
+    "name": "三堡步行桥 · 六边形空心拱肋检修断面",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://csdqyfh.ijournals.cn/csdqyfh/article/pdf/240757",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0134",
+    "id": "roads-v4-hz-boarding-stage",
+    "name": "亚残运村 · 移动接驳平台",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://tidenews.com.cn/news.html?id=2610671",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0135",
+    "id": "roads-v4-hz-dual-rail-stair",
+    "name": "小河公园 · 跨运河人行桥双层扶手梯段",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zj.people.com.cn/n2/2025/0829/c370990-41336890.html",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0136",
+    "id": "roads-v4-hz-milled-overlay",
+    "name": "杨公堤 · 精铣刨与薄层摊铺接头",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3174/site/attach/-1/2307180935133992946.pdf",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0137",
+    "id": "roads-v4-hz-escape-chute",
+    "name": "博奥隧道 · 路面翻盖与下滑通道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://hznews.hangzhou.com.cn/chengshi/content/2021-11/03/content_8087634.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0138",
+    "id": "roads-v4-hz-gabion-apron",
+    "name": "拱宸桥 · 钢筋石笼桥基护脚",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://cs.zjol.com.cn/zjbd/hz16503/201901/t20190130_9373630.shtml",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0139",
+    "id": "roads-v4-hz-scale-bond",
+    "name": "钱塘江 · 鱼鳞塘顶与迎潮砌层",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/content/2025-05/19/content_8997987_3.htm",
+    "origin": "generated"
+  },
+  {
+    "number": "DL0140",
+    "id": "roads-v4-hz-spine-transfer",
+    "name": "钱塘 · 双曲面人字脊滑道",
+    "author": "代码生成世界 contributors",
+    "license": "MIT (geometry and code) + CC0-1.0 (credited PBR maps)",
+    "licenseUrl": "https://opensource.org/license/mit",
+    "url": "https://www.hzzx.gov.cn/cshz/content/2022-05/11/content_8251674.htm",
+    "origin": "generated"
+  }
+]
